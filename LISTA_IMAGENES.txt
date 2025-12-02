@@ -1,0 +1,144 @@
+================================================================================
+          LISTA DE IMÁGENES REALES UTILIZADAS EN MR CONFECCIONES
+================================================================================
+
+📸 CARRUSEL PRINCIPAL (Hero Section - 1920x800px)
+────────────────────────────────────────────────────────────────────────────
+
+  SLIDE 1 - "Descubre Tu Estilo Perfecto"
+  Fuente: Unsplash
+  URL: https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=1920&h=800
+  Contenido: Mujer con ropa de moda elegante
+  Filtros: Degradado DORADO-NEGRO
+  
+  SLIDE 2 - "Elegancia y Calidad"
+  Fuente: Unsplash
+  URL: https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&h=800
+  Contenido: Prendas premium de confección
+  Filtros: Degradado DORADO-BEIGE
+  
+  SLIDE 3 - "Tu Estilo Único"
+  Fuente: Unsplash
+  URL: https://images.unsplash.com/photo-1539008588-a694612066ba?w=1920&h=800
+  Contenido: Styling profesional de moda
+  Filtros: Degradado BEIGE-NEGRO
+
+================================================================================
+📸 SECCIÓN "ACERCA DE" (500x500px)
+────────────────────────────────────────────────────────────────────────────
+
+  Título: Acerca de MR Confecciones
+  Fuente: Unsplash
+  URL: https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=500&h=500
+  Contenido: Modelo mostrando ropa profesional
+
+================================================================================
+📸 SECCIÓN PORTAFOLIO (500x400px c/u)
+────────────────────────────────────────────────────────────────────────────
+
+  ITEM 1 - "Colección Premium"
+  Fuente: Unsplash
+  URL: https://images.unsplash.com/photo-1595777707802-7b926ef60854?w=500&h=400
+  Contenido: Colección de prendas exclusivas
+  
+  ITEM 2 - "Diseños Exclusivos"
+  Fuente: Unsplash
+  URL: https://images.unsplash.com/photo-1495217269840-e51953f4213f?w=500&h=400
+  Contenido: Diseños personalizados y elegantes
+
+================================================================================
+📸 SECCIÓN SERVICIOS/PRODUCTOS (400x300px c/u)
+────────────────────────────────────────────────────────────────────────────
+
+  1️⃣ SERVICIO 1 - "The Signature Look" ($150,000)
+     Fuente: Unsplash
+     URL: https://images.unsplash.com/photo-1591868827798-f12e2e23f16f?w=400&h=300
+     Contenido: Asesoría de moda personalizada
+  
+  2️⃣ SERVICIO 2 - "Capsule Wardrobe" ($200,000)
+     Fuente: Unsplash
+     URL: https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=300
+     Contenido: Colección versátil y elegante
+  
+  3️⃣ SERVICIO 3 - "Brand Styling" ($180,000)
+     Fuente: Unsplash
+     URL: https://images.unsplash.com/photo-1539008588-a694612066ba?w=400&h=300
+     Contenido: Styling profesional
+  
+  4️⃣ SERVICIO 4 - "Confección Personalizada" ($250,000)
+     Fuente: Unsplash
+     URL: https://images.unsplash.com/photo-1595777707802-7b926ef60854?w=400&h=300
+     Contenido: Prendas exclusivas personalizadas
+  
+  5️⃣ SERVICIO 5 - "Consultoría de Imagen" ($300,000)
+     Fuente: Unsplash
+     URL: https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300
+     Contenido: Transformación de imagen personal
+  
+  6️⃣ SERVICIO 6 - "Asesoría de Color" ($120,000)
+     Fuente: Unsplash
+     URL: https://images.unsplash.com/photo-1495217269840-e51953f4213f?w=400&h=300
+     Contenido: Selección de colores personalizados
+
+================================================================================
+🎨 ESQUEMA DE COLORES UTILIZADO
+────────────────────────────────────────────────────────────────────────────
+
+  DORADO:  #d4af37  (Usado en botones, textos destacados, degrados)
+  NEGRO:   #1a1a1a  (Fondo principal, navbar, textos)
+  BEIGE:   #f5f5dc  (Fondos secundarios, texto alterno, degrados)
+
+================================================================================
+✨ CARACTERÍSTICAS DE LAS IMÁGENES
+────────────────────────────────────────────────────────────────────────────
+
+  ✓ Todas las imágenes son de alta calidad (Unsplash)
+  ✓ Optimizadas para web (responsive)
+  ✓ Carga rápida (CDN global)
+  ✓ Totalmente responsive en dispositivos móviles
+  ✓ Filtros y degradados superpuestos
+  ✓ Sincronizadas con carrusel automático
+  ✓ Proporción de aspecto mantenida en todos los breakpoints
+
+================================================================================
+📱 RESPONSIVIDAD
+────────────────────────────────────────────────────────────────────────────
+
+  Todas las imágenes se adaptan automáticamente a:
+  
+  📱 Móvil (< 576px)
+  📱 Tablet (576px - 992px)
+  💻 Escritorio (> 992px)
+  
+  Usando:
+  - Bootstrap 5 Grid System
+  - CSS Media Queries
+  - background-size: cover
+  - object-fit: cover
+
+================================================================================
+🔄 CÓMO SE CARGAN LAS IMÁGENES
+────────────────────────────────────────────────────────────────────────────
+
+  1. HTML carga las URLs de Unsplash
+  2. CSS aplica degrados y estilos
+  3. JavaScript maneja la interactividad
+  4. localStorage almacena preferencias del usuario
+  
+  Las imágenes se cargan desde CDN global de Unsplash, garantizando:
+  - Velocidad de carga óptima
+  - Disponibilidad 99.9%
+  - Escalado automático según dispositivo
+
+================================================================================
+💡 PRÓXIMOS PASOS PARA MEJORAR
+────────────────────────────────────────────────────────────────────────────
+
+  Opcional:
+  1. Agregar más servicios/productos
+  2. Cambiar imágenes según preferencia
+  3. Añadir videos en el carrusel
+  4. Implementar filtros de portafolio
+  5. Agregar más testimonios predefinidos
+
+================================================================================

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MR Confecciones - Elegancia y Estilo en Cada Prenda</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome para iconos -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts - Sans Serif -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar Elegante -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top navbar-elegante">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold" href="#inicio" style="font-size: 1.8rem; letter-spacing: 2px;">
+                <span class="text-dorado">MR</span> Confecciones
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Acerca De</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portafolio">Portafolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#comentarios">Testimonios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section con Carrusel -->
+    <section id="inicio" class="hero-section">
+        <div id="carouselPrincipal" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="hero-slide" style="background: linear-gradient(135deg, rgba(26, 26, 26, 0.7) 0%, rgba(212, 175, 55, 0.7) 100%), url('https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=1920&h=800&fit=crop');">
+                        <div class="hero-content">
+                            <h1 class="hero-title">Descubre Tu Estilo Perfecto</h1>
+                            <p class="hero-subtitle">con MR Confecciones</p>
+                            <a href="#servicios" class="btn btn-gold btn-lg mt-4">Explorar Colección</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-slide" style="background: linear-gradient(135deg, rgba(212, 175, 55, 0.7) 0%, rgba(245, 245, 220, 0.7) 100%), url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&h=800&fit=crop');">
+                        <div class="hero-content">
+                            <h1 class="hero-title">Elegancia y Calidad</h1>
+                            <p class="hero-subtitle">Prendas Exclusivas para Cada Ocasión</p>
+                            <a href="#servicios" class="btn btn-gold btn-lg mt-4">Ver Servicios</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-slide" style="background: linear-gradient(135deg, rgba(245, 245, 220, 0.7) 0%, rgba(26, 26, 26, 0.7) 100%), url('https://images.unsplash.com/photo-1539008588-a694612066ba?w=1920&h=800&fit=crop');">
+                        <div class="hero-content">
+                            <h1 class="hero-title">Tu Estilo Único</h1>
+                            <p class="hero-subtitle">Descubre Diseños Exclusivos</p>
+                            <a href="#contacto" class="btn btn-gold btn-lg mt-4">Contáctanos</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselPrincipal" data-bs-slide="prev">
+                <span><i class="fas fa-chevron-left"></i></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselPrincipal" data-bs-slide="next">
+                <span><i class="fas fa-chevron-right"></i></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Sección Acerca De -->
+    <section id="about" class="py-5 about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="about-image">
+                        <img src="./1000064865.png" alt="Acerca De MR Confecciones" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <h2 class="section-title">Acerca de MR Confecciones</h2>
+                    <p class="about-text">
+                        MR Confecciones es una empresa dedicada a la confección de prendas de alta calidad. Con más de 15 años de experiencia, 
+                        hemos consolidado nuestra reputación en la industria textil.
+                    </p>
+                    <p class="about-text">
+                        Nuestro equipo de diseñadores especializados crea colecciones exclusivas que combinan elegancia, confort y sostenibilidad. 
+                        Cada prenda es confeccionada con materiales premium y atención al detalle.
+                    </p>
+                    <ul class="about-features">
+                        <li><i class="fas fa-check"></i> Materiales 100% premium</li>
+                        <li><i class="fas fa-check"></i> Diseños exclusivos y personalizados</li>
+                        <li><i class="fas fa-check"></i> Atención personalizada al cliente</li>
+                        <li><i class="fas fa-check"></i> Envíos rápidos y seguros</li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-gold btn-lg mt-4">Conoce Nuestros Servicios</a>
+                </div>
+            </div>
+        </div>
+    </section>
+        </div>
+    </section>
+
+    <!-- Sección Servicios (Productos/Servicios) -->
+    <section id="servicios" class="py-5 servicios-section">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Nuestros Servicios</h2>
+            <div class="row" id="productosContainer">
+                <!-- Los servicios se cargarán con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Portafolio -->
+    <section id="portafolio" class="py-5 portafolio-section">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Portafolio</h2>
+            <div class="row" id="portafolioContainer">
+                <div class="col-md-6 mb-4">
+                    <div class="portfolio-item">
+                        <img src="./coleccionpm1.jpg" alt="Portafolio" class="img-fluid">
+                        <div class="portfolio-overlay">
+                            <h5>Colección Premium</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="portfolio-item">
+                        <img src="./premium2.webp" alt="Portafolio" class="img-fluid">
+                        <div class="portfolio-overlay">
+                            <h5>Diseños Exclusivos</h5>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Testimonios/Comentarios -->
+    <section id="comentarios" class="py-5 testimonios-section">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Comentarios de nuestros clientes</h2>
+            
+            <!-- Formulario para agregar comentario -->
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <div class="comentario-form">
+                        <h5 class="mb-4">Comparte tu experiencia</h5>
+                        <form id="formComentario">
+                            <div class="mb-3">
+                                <input type="text" class="form-control" id="nombreComentario" placeholder="Tu nombre" required>
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" id="textoComentario" rows="3" placeholder="Tu comentario..." required></textarea>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <select class="form-select" id="calificacion" required>
+                                        <option value="">Selecciona calificación</option>
+                                        <option value="5">⭐⭐⭐⭐⭐ Excelente</option>
+                                        <option value="4">⭐⭐⭐⭐ Muy Bueno</option>
+                                        <option value="3">⭐⭐⭐ Bueno</option>
+                                        <option value="2">⭐⭐ Regular</option>
+                                        <option value="1">⭐ Malo</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <button type="submit" class="btn btn-gold w-100">Enviar Comentario</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lista de comentarios -->
+            <div class="row" id="comentariosContainer">
+                <!-- Los comentarios se cargarán con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="py-5 contacto-section">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Contáctanos</h2>
+            <div class="row">
+                <!-- Información de Contacto -->
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="contacto-info">
+                        <h5 class="mb-4">Información de Contacto</h5>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h6>Teléfono</h6>
+                                <p>+57 323-517-4778</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h6>Email</h6>
+                                <p>info@mrconfecciones.com</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h6>Ubicación</h6>
+                                <p>Belen Miravalle, Medellín Ant.</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h6>Horario</h6>
+                                <p>Lun-Vie: 9:00 AM - 6:00 PM<br>Sábado: 10:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulario de Contacto -->
+                <div class="col-lg-6">
+                    <form id="formContacto" class="contacto-form">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="nombreContacto" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" id="emailContacto" placeholder="Tu correo electrónico" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="asuntoContacto" placeholder="Asunto" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" id="mensajeContacto" rows="4" placeholder="Tu mensaje..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold w-100">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h6 class="text-dorado mb-3">MR Confecciones</h6>
+                    <p class="text-muted small">Confecciones de alta calidad con diseños exclusivos para tu estilo único.</p>
+                </div>
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h6 class="text-dorado mb-3">Enlaces Rápidos</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#inicio" class="text-muted">Inicio</a></li>
+                        <li><a href="#about" class="text-muted">Acerca De</a></li>
+                        <li><a href="#servicios" class="text-muted">Servicios</a></li>
+                        <li><a href="#contacto" class="text-muted">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h6 class="text-dorado mb-3">Síguenos</h6>
+                    <div class="social-links">
+                        <a href="#" class="text-dorado me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-dorado me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-dorado me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-dorado"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center py-3">
+                <p class="text-muted small mb-0">&copy; 2024 MR Confecciones. Todos los derechos reservados.</p>
+                <p class="text-muted small">Diseñado con <span class="text-dorado">♥</span> por tu equipo MR</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript Personalizado -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎀 Confecciones Premium - Centro de Recursos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f5dc, #d4af37);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #1a1a1a;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: #d4af37;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 3rem;
+        }
+        
+        .card {
+            background: white;
+            border: 3px solid #d4af37;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.3);
+        }
+        
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        
+        .card h2 {
+            color: #1a1a1a;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .card-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        
+        button {
+            background: #d4af37;
+            color: #1a1a1a;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+            flex: 1;
+            min-width: 100px;
+        }
+        
+        button:hover {
+            background: #c19a1f;
+            transform: scale(1.05);
+        }
+        
+        button.secondary {
+            background: #f5f5dc;
+            border: 2px solid #d4af37;
+            color: #1a1a1a;
+        }
+        
+        button.secondary:hover {
+            background: #d4af37;
+        }
+        
+        .features {
+            background: white;
+            border: 3px solid #d4af37;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .features h2 {
+            color: #d4af37;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+        
+        .features-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .feature-item {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .feature-icon {
+            font-size: 1.8rem;
+            flex-shrink: 0;
+        }
+        
+        .feature-content h3 {
+            color: #1a1a1a;
+            margin-bottom: 5px;
+        }
+        
+        .feature-content p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: #1a1a1a;
+            color: #d4af37;
+            border-radius: 15px;
+            margin-top: 2rem;
+        }
+        
+        .quick-access {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 2rem 0;
+        }
+        
+        .quick-btn {
+            display: block;
+            padding: 15px 20px;
+            background: white;
+            border: 2px solid #d4af37;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #1a1a1a;
+            font-weight: bold;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .quick-btn:hover {
+            background: #d4af37;
+            transform: scale(1.05);
+        }
+        
+        .info-box {
+            background: rgba(212, 175, 55, 0.1);
+            border-left: 5px solid #d4af37;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            color: #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎀 Confecciones Premium</h1>
+            <p class="subtitle">Centro de Recursos y Documentación</p>
+        </header>
+
+        <div class="info-box">
+            <strong>ℹ️ Bienvenido:</strong> Este centro de recursos te ayudará a entender y utilizar todas las funcionalidades del sitio web.
+        </div>
+
+        <h2 style="color: #d4af37; margin-bottom: 1.5rem; text-align: center;">🚀 Acceso Rápido</h2>
+        
+        <div class="quick-access">
+            <a href="index.html" class="quick-btn" target="_blank">🌐 Ver Sitio Web</a>
+            <a href="PANEL_PRUEBAS.html" class="quick-btn" target="_blank">🧪 Panel de Pruebas</a>
+            <a href="DATOS_EJEMPLO.html" class="quick-btn" target="_blank">📋 Datos de Ejemplo</a>
+            <a href="README.md" class="quick-btn" target="_blank">📖 Documentación</a>
+        </div>
+
+        <h2 style="color: #d4af37; margin: 2rem 0 1.5rem; text-align: center;">✨ Características Principales</h2>
+        
+        <div class="features">
+            <div class="features-list">
+                <div class="feature-item">
+                    <div class="feature-icon">📱</div>
+                    <div class="feature-content">
+                        <h3>Responsive Design</h3>
+                        <p>Se adapta perfectamente a móvil, tablet y desktop</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🛒</div>
+                    <div class="feature-content">
+                        <h3>Carrito de Compras</h3>
+                        <p>Agregar productos y gestionar compras</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">💬</div>
+                    <div class="feature-content">
+                        <h3>Sistema de Comentarios</h3>
+                        <p>Con calificación por estrellas</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">📧</div>
+                    <div class="feature-content">
+                        <h3>Formulario de Contacto</h3>
+                        <p>Recibe mensajes de tus clientes</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">💾</div>
+                    <div class="feature-content">
+                        <h3>LocalStorage</h3>
+                        <p>Almacenamiento seguro en navegador</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🎨</div>
+                    <div class="feature-content">
+                        <h3>Diseño Premium</h3>
+                        <p>Colores dorado, negro y beige</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h2 style="color: #d4af37; margin: 2rem 0 1.5rem; text-align: center;">📚 Recursos Disponibles</h2>
+
+        <div class="grid">
+            <!-- SITIO PRINCIPAL -->
+            <div class="card">
+                <div class="card-icon">🌐</div>
+                <h2>Sitio Web Principal</h2>
+                <p>El sitio web completo de Confecciones Premium con todas las secciones funcionales.</p>
+                <div class="info-box" style="margin: 15px 0; border-left-color: #d4af37;">
+                    <strong>Incluye:</strong><br>
+                    • Menú de navegación<br>
+                    • Carrusel de imágenes<br>
+                    • 8 productos<br>
+                    • Comentarios y contacto
+                </div>
+                <div class="card-buttons">
+                    <button onclick="window.open('index.html', '_blank')">Abrir Sitio</button>
+                </div>
+            </div>
+
+            <!-- PANEL DE PRUEBAS -->
+            <div class="card">
+                <div class="card-icon">🧪</div>
+                <h2>Panel de Pruebas</h2>
+                <p>Interfaz avanzada para testear y gestionar todas las funcionalidades del sitio.</p>
+                <div class="info-box" style="margin: 15px 0; border-left-color: #d4af37;">
+                    <strong>Funcionalidades:</strong><br>
+                    • Agregar productos<br>
+                    • Ver estadísticas<br>
+                    • Crear backups<br>
+                    • Exportar datos
+                </div>
+                <div class="card-buttons">
+                    <button onclick="window.open('PANEL_PRUEBAS.html', '_blank')">Abrir Panel</button>
+                </div>
+            </div>
+
+            <!-- DATOS DE EJEMPLO -->
+            <div class="card">
+                <div class="card-icon">📋</div>
+                <h2>Datos de Ejemplo</h2>
+                <p>Ejemplos de JSON con datos de ejemplo para probar el sitio rápidamente.</p>
+                <div class="info-box" style="margin: 15px 0; border-left-color: #d4af37;">
+                    <strong>Incluye:</strong><br>
+                    • Productos<br>
+                    • Comentarios<br>
+                    • Contactos<br>
+                    • Carrito
+                </div>
+                <div class="card-buttons">
+                    <button onclick="window.open('DATOS_EJEMPLO.html', '_blank')">Ver Ejemplos</button>
+                </div>
+            </div>
+
+            <!-- DOCUMENTACIÓN -->
+            <div class="card">
+                <div class="card-icon">📖</div>
+                <h2>Documentación Completa</h2>
+                <p>Guía detallada del proyecto, características, tecnologías y comandos útiles.</p>
+                <div class="info-box" style="margin: 15px 0; border-left-color: #d4af37;">
+                    <strong>Temas:</strong><br>
+                    • Características<br>
+                    • Tecnologías usadas<br>
+                    • Comandos de consola<br>
+                    • Compatibilidad
+                </div>
+                <div class="card-buttons">
+                    <button onclick="alert('Abre README.md con tu editor')">Leer README</button>
+                </div>
+            </div>
+
+            <!-- PERSONALIZACIÓN -->
+            <div class="card">
+                <div class="card-icon">✏️</div>
+                <h2>Guía de Personalización</h2>
+                <p>Instrucciones paso a paso para personalizar el sitio según tus necesidades.</p>
+                <div class="info-box" style="margin: 15px 0; border-left-color: #d4af37;">
+                    <strong>Aprenderás a:</strong><br>
+                    • Cambiar nombre empresa<br>
+                    • Modificar colores<br>
+                    • Agregar productos<br>
+                    • Integrar backend
+                </div>
+                <div class="card-buttons">
+                    <button onclick="alert('Abre PERSONALIZACION.md con tu editor')">Leer Guía</button>
+                </div>
+            </div>
+
+            <!-- INICIO RÁPIDO -->
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h2>Inicio Rápido</h2>
+                <p>Guía resumida para empezar a usar el sitio en solo 3 pasos.</p>
+                <div class="info-box" style="margin: 15px 0; border-left-color: #d4af37;">
+                    <strong>Contenido:</strong><br>
+                    • 3 pasos para empezar<br>
+                    • Comandos útiles<br>
+                    • Checklist<br>
+                    • Tips y trucos
+                </div>
+                <div class="card-buttons">
+                    <button onclick="alert('Abre INICIO_RAPIDO.txt con tu editor')">Leer Guía</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- FUNCIONALIDADES TÉCNICAS -->
+        <h2 style="color: #d4af37; margin: 2rem 0 1.5rem; text-align: center;">🛠️ Funcionalidades Técnicas</h2>
+
+        <div class="features">
+            <div class="features-list">
+                <div class="feature-item">
+                    <div class="feature-icon">📱</div>
+                    <div class="feature-content">
+                        <h3>HTML5 Semántico</h3>
+                        <p>Estructura bien organizada y accesible</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🎨</div>
+                    <div class="feature-content">
+                        <h3>CSS3 Avanzado</h3>
+                        <p>Variables, gradientes y animaciones</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">⚙️</div>
+                    <div class="feature-content">
+                        <h3>JavaScript Moderno</h3>
+                        <p>ES6+ con funciones optimizadas</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🔲</div>
+                    <div class="feature-content">
+                        <h3>Bootstrap 5</h3>
+                        <p>Framework responsivo confiable</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">💾</div>
+                    <div class="feature-content">
+                        <h3>LocalStorage API</h3>
+                        <p>Almacenamiento persistente en navegador</p>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">🎯</div>
+                    <div class="feature-content">
+                        <h3>Intersection Observer</h3>
+                        <p>Animaciones eficientes al hacer scroll</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- COMANDOS ÚTILES -->
+        <div class="info-box" style="margin: 2rem 0; padding: 20px; background: #1a1a1a; border-left-color: #d4af37; color: #d4af37;">
+            <h3>💡 Comandos Útiles en Consola (F12)</h3>
+            <p style="margin-top: 10px; color: #ccc;">
+                <strong>Ver datos:</strong> <code>exportarDatos()</code><br>
+                <strong>Ver carrito:</strong> <code>obtenerResumenCarrito()</code><br>
+                <strong>Ver promedio calificación:</strong> <code>obtenerCalificacionPromedio()</code><br>
+                <strong>Limpiar datos:</strong> <code>limpiarDatos()</code>
+            </p>
+        </div>
+
+        <!-- ESTRUCTURA DE ARCHIVOS -->
+        <div class="features">
+            <h2 style="color: #d4af37; margin-bottom: 20px;">📂 Estructura de Archivos</h2>
+            <pre style="background: #f5f5f5; padding: 15px; border-radius: 8px; overflow-x: auto; color: #1a1a1a;">
+sitio web con IA/
+├── 📄 <strong>index.html</strong>              ← El sitio web (ABRE ESTO)
+├── 🎨 style.css                   ← Estilos CSS
+├── 💻 script.js                   ← Funcionalidades JS
+│
+├── 📚 DOCUMENTACIÓN:
+├── 📖 README.md                   ← Documentación completa
+├── ✏️  PERSONALIZACION.md          ← Guía de personalización
+├── ⚡ INICIO_RAPIDO.txt           ← Guía rápida
+│
+├── 🧪 HERRAMIENTAS:
+├── 🧪 PANEL_PRUEBAS.html          ← Panel avanzado de pruebas
+├── 📋 DATOS_EJEMPLO.html          ← Ejemplos de JSON
+├── 📄 RECURSOS.html               ← Este archivo
+│
+└── ⚙️ CÓDIGO AVANZADO:
+   └── 💾 UTILIDADES_AVANZADAS.js   ← Funciones extra (opcional)
+            </pre>
+        </div>
+
+        <!-- COMPATIBILIDAD -->
+        <div class="features">
+            <h2 style="color: #d4af37; margin-bottom: 20px;">🌐 Compatibilidad de Navegadores</h2>
+            <div class="features-list">
+                <div class="feature-item">
+                    <div class="feature-icon">✅</div>
+                    <div class="feature-content">
+                        <h3>Chrome/Chromium</h3>
+                        <p>Completamente compatible</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✅</div>
+                    <div class="feature-content">
+                        <h3>Firefox</h3>
+                        <p>Completamente compatible</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✅</div>
+                    <div class="feature-content">
+                        <h3>Safari</h3>
+                        <p>Completamente compatible</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✅</div>
+                    <div class="feature-content">
+                        <h3>Edge</h3>
+                        <p>Completamente compatible</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <h3 style="margin-bottom: 15px;">🎀 Confecciones Premium</h3>
+            <p>Sitio Web Profesional - v1.0</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">
+                Hecho con ♥ | Bootstrap + HTML5 + CSS3 + JavaScript<br>
+                Diciembre 2024
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
